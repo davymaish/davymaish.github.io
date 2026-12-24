@@ -134,8 +134,13 @@ h6 {
 }
 
 #header .avatar img{
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   height: auto;
   border-radius: 50%;
+  clip-path: circle(50%);
 }
 
 @media (min-width: 992px) {
