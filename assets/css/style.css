@@ -1289,3 +1289,7 @@ section .container {
 .credits a:hover {
   color: #fff;
 }
+.about-me .about-thumbnail {
+  height: 145px;
+  width: auto;
+}
