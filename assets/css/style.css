@@ -135,6 +135,7 @@ h6 {
 
 #header .avatar img{
   height: auto;
+  border-radius: 50%;
 }
 
 @media (min-width: 992px) {
