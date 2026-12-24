@@ -1293,3 +1293,8 @@ section .container {
   height: 145px;
   width: auto;
 }
+
+.about-me .about-thumbnail {
+  height: 145px;
+  width: auto;
+}
